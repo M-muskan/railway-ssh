@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Railway System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<nav class="bg-blue-600 text-white p-4 flex justify-between">
+    <h1 class="text-xl font-bold">Railway System</h1>
+    <div>
+        <a href="/dashboard" class="mr-4">Dashboard</a>
+        <a href="/trains">Trains</a>
+    </div>
+</nav>
+
+<div class="p-6">
+    {% block content %}{% endblock %}
+</div>
+</body>
+</html>
